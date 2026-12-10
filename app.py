@@ -23,8 +23,8 @@ try:
 except FileNotFoundError:
     st.error("model.joblib is missing. Please add it to the project folder.")
     st.stop()
-except Exception:
-    st.error("Unable to load the model. Please check your model file.")
+except Exception as e:
+    st.error(f"Model loading error: {e}")
     st.stop()
 
 # Passenger inputs
